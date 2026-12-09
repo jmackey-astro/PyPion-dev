@@ -1,3 +1,10 @@
+# Development has moved
+
+pion-reader is now developed as pypion in https://github.com/greensh16/PyPion
+(see its `doc/dev.md`).  The notes below are for this archived repository,
+which made the last pion-reader release (2.0.2, which installs pypion and contains only the alias module
+`pion_reader`).
+
 # For development
 
 ## Local installation
