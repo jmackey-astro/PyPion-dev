@@ -30,7 +30,7 @@ yt = ["pypion[yt] >= 2.1.0"]
 
 [project.urls]
 Homepage = "https://github.com/greensh16/PyPion"
-Documentation = "https://pion-docs-dev.readthedocs.io/en/latest/python.html"
+Documentation = "https://www.sgreen.au/PyPion/"
 Issues = "https://github.com/greensh16/PyPion/issues"
 
 # only the alias package pion_reader; the code is in pypion
